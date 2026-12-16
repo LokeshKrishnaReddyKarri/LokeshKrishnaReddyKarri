@@ -1,4 +1,10 @@
-## Hi there 👋
+# Hi, I'm Lokesh
+
+
+## My configs
+[kitty-config](https://github.com/LokeshKrishnaReddyKarri/kitty-config), [rofi-config](https://github.com/LokeshKrishnaReddyKarri/rofi-config)
+
+> "If it works, don't touch it. If it's ugly, rice it."
 
 <!--
 **LokeshKrishnaReddyKarri/LokeshKrishnaReddyKarri** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
